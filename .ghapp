@@ -1,0 +1,9 @@
+{
+  "id": 199288762,
+  "created_at": "2026-12-30T05:40:25.000Z",
+  "repository_selection": "all",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  }
+}
