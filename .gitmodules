@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/yiming-s/yiming-s.r-universe.dev
 	branch = HEAD
+[submodule "eegwhiten"]
+	path = eegwhiten
+	url = https://github.com/Yiming-S/eegwhiten
+	branch = v1.1.0
